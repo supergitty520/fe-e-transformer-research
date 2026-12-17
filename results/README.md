@@ -1,6 +1,8 @@
 # 结果文件说明
 
-主要可引用结果：
+[v0.2 · 方向对照与独立复算](direction_v02/README.md)
+
+## v0.1 原始实验
 
 - `direct_compare_d24_seed{31,47,59,71,89}.json`：未参与调参的五种子直接确认集。
 - `direct_compare_summary.md` / `.json`：固定步数、近似反传预算、墙钟预算和配对区间。

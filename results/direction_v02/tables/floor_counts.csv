@@ -1,0 +1,7 @@
+condition,phase,n,changed,only_floor,only_M,earlier_floor,later_floor,net_capped_delta
+mid,never,19,0,0,0,0,0,0
+mid,already_hit,0,0,0,0,0,0,0
+mid,before,77,16,3,3,7,9,192
+clean,never,25,0,0,0,0,0,0
+clean,already_hit,0,0,0,0,0,0,0
+clean,before,71,17,2,2,9,8,2464

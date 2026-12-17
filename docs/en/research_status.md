@@ -2,6 +2,12 @@
 
 [中文](../research_status.md) | **English**
 
+## 17 December 2026 · v0.2
+
+The [revision](../../paper/fe_e_preprint.md) and [replication archive](../../results/direction_v02/README.md) document 96 paired seeds, 64 additional displacement-control seeds and 24 CPU probes. In the primary test, 80 versus 77 seeds reached criterion (exact two-sided p = 0.648). The data establish neither superiority nor equivalence. From the root, run <code>python3 -B scripts/check_direction_release.py</code> to audit the findings or <code>python3 -B scripts/build_v02.py</code> to build the paper.
+
+## August 2026 · v0.1 historical record
+
 Updated: 2026-08-07.
 
 ## One-sentence conclusion

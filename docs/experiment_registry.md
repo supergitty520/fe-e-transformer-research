@@ -2,6 +2,12 @@
 
 **中文** | [English](en/experiment_registry.md)
 
+## 2026 年 12 月 17 日 · v0.2
+
+[修订稿](../paper/fe_e_preprint.md)与[数据、校验和复算说明](../results/direction_v02/README.md)记录了 96 个配对种子的主实验、64 个新种子的位移对照和 24 个单步 CPU 探针。主检验中质量方向和高斯方向分别有 80 与 77 个种子达标，双侧精确 p = 0.648。没有确证方向优势，也无法判定等效。可从根目录运行 <code>python3 -B scripts/check_direction_release.py</code>。新版排版使用 <code>python3 -B scripts/build_v02.py</code>。
+
+## 2026 年 8 月 · v0.1 历史记录
+
 该表用于区分正式证据、探索结果、主动停止和失效运行。详细配置以对应manifest和报告为准。
 
 | 阶段 | 规模与协议 | 主要问题 | 状态 | 主要入口 |

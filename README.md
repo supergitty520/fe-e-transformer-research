@@ -2,18 +2,23 @@
 
 **中文** | [English](README_EN.md)
 
-这是一个工程研究原型，用一维线性有限元的刚度、质量装配约束
-Transformer 残差流上的任务梯度，并用相对熵覆盖度描述梯度能量沿深度的集中。
+**公开预印本 v0.2 · 2026 年 12 月 17 日 · XUEZHENG WANG**
 
-方法正式命名为 **FE-E（Finite-Element and Entropy）**。这是研究档案，而不是已经成熟的
-训练配方。当前证据不支持把 FE-E 作为通用优化器或默认正则项：在最新的128层单种子
-剂量—传播噪声实验中，12个FE-E配对只有3个更早确认99% token accuracy，9个更晚；
-正向结果集中在持续的层间能量集中和低剂量高频扰动。更稳妥的研究方向，是把刚度、质量
-与熵先作为传播观测器，再检验它们能否预测未来失稳并触发少量、可回滚的干预。
+[英文论文 PDF](output/pdf/FE-E_preprint_v0.2.pdf) · [可编辑正文](paper/fe_e_preprint.md) · [实验记录与复算](results/direction_v02/README.md) · [发布版本](https://github.com/supergitty520/fe-e-transformer-research/releases/tag/v0.2) · [v0.1 原稿](paper/fe_e_preprint_v0.1.md)
 
-> **Private research preview · 2026-08-07**  
-> 仓库保留正结果、负结果、主动停止、失效试跑和方法变更。任何单种子结果都不得外推为
-> 7B级语言模型的训练收益。
+FE-E 把任务损失对各层残差状态的梯度视作沿深度的向量场，用有限元质量、刚度和相对熵覆盖度描述它。v0.2 单独检验质量修正的方向。**在合成反序列任务上，尚无可靠证据表明质量方向比匹配长度的高斯方向更容易达到学习目标。** 数据也不足以证明两者等效。
+
+| 匹配量与条件 | 质量达标 | 高斯达标 | 达标率差及 95% 逐项区间（百分点） |
+|---|---:|---:|---:|
+| 附加梯度，有中层放大，主检验 | 80/96 | 77/96 | +3.13 [−5.21, +12.50] |
+| 附加梯度，无中层放大 | 83/96 | 82/96 | +1.04 [−7.29, +9.38] |
+| 额外参数位移，有中层放大，独立补测 | 48/64 | 55/64 | −10.94 [−23.44, +1.56] |
+
+主实验与补测共 160 个训练种子、1,536 条完整轨迹。前两行共用种子。第三行的四条方向对照只把任务梯度写入动量，不能与前两行合并。每条轨迹训练 4,096 步，每 32 步验证，连续三次词元准确率达到 99% 计为达标。
+
+第一次修正时，等长高斯梯度经 AdamW 后引起的额外位移中位比值为质量方向的 69.6 倍。另用 24 个独立 CPU 种子检查，质量方向每次都更明显地改变了预测分布，却只有 10 次降低了相对 GS 的即时损失。预测变化与学习收益要分别测量。
+
+从仓库根目录运行 <code>python3 -B scripts/check_direction_release.py</code> 即可独立复算关键数字，无需 GPU。完整复算命令、重训方法与数据范围见[复现说明](results/direction_v02/README.md)。本稿未经同行评审。下方保留 8 月研究档案，旧版中的计时排名和理论边界以 v0.2 更正为准。
 
 ## 仓库导航
 
@@ -33,7 +38,7 @@ Transformer 残差流上的任务梯度，并用相对熵覆盖度描述梯度�
   [中文研究文章](output/markdown/刚度约束和信息熵对深度学习的反作用及引申.md)。
 
 完整数学审计见[研究报告](docs/research_report.md)，五随机种子早期正面对照见
-[直接对照汇总](results/direct_compare_summary.md)，最新条件性实验见
+[直接对照汇总](results/direct_compare_summary.md)，8 月条件性实验见
 [剂量—传播噪声报告](docs/mlx_d128_s47_fee_dose_noise_acc99_report.md)。
 
 新增的 Apple MLX 24 层工程实验比较了 AdamW、Gradient Smoothing、常开 FE-E、固定
@@ -100,15 +105,13 @@ seed 31；seed 47、59 中门控 0 次介入，混合方案与纯 GS 严格平�
 [AdamW 同构观察器报告](docs/mlx_d128_s31_adamw_fee_vs_sham_report.md)，曲线位于
 `output/figures/fee_d128_s31_adamw_fee_vs_sham.{png,svg}`。
 
-英文预印本由 **XUEZHENG WANG** 署名，位于 `output/pdf/FE-E_preprint_v0.1.pdf`；
-PDF 内嵌完整代码与结果ZIP；独立ZIP属于可重新生成的Release制品，不进入主Git历史。
-可编辑正文在 `paper/fe_e_preprint.md`。
+[8 月版 PDF](output/pdf/FE-E_preprint_v0.1.pdf) 保留原嵌入附件。
+[12 月版 PDF](output/pdf/FE-E_preprint_v0.2.pdf) 与可复算的训练日志分开发布。
 
 ## 授权
 
 软件、测试、实验和分析代码采用Apache License 2.0；论文、研究文档、图表和程序生成
-实验数据采用CC BY 4.0。完整路径规则见[许可证适用范围](LICENSE_SCOPE.md)。GitHub
-Private只控制访问，不撤销开放许可证已经授予合法接收者的权利。
+实验数据采用CC BY 4.0。完整路径规则见[许可证适用范围](LICENSE_SCOPE.md)。
 
 ## 目录
 
@@ -137,7 +140,8 @@ Private只控制访问，不撤销开放许可证已经授予合法接收者的�
   5000 步删失、配对胜负、门控介入和完整性证据，生成 PNG/SVG 图、JSON 与中文报告。
 - `scripts/analyze_mlx_d128_s31_adamw_fee_vs_sham.py`：分析 AdamW + 门控 FE-E 与同构
   sham observer 的首次介入前匹配、主终点、门控事件、内存和局部步耗时。
-- `scripts/build_preprint.py`：离线生成预印本 PDF。
+- `scripts/build_preprint.py`：生成 v0.1 PDF。
+- <code>scripts/build_v02.py</code> 读取新正文与逐种子数据，生成 v0.2 PDF 和两幅图。
 - `scripts/package_preprint.py`：生成代码附件并嵌入 PDF。
 
 ## 快速验证

@@ -24,3 +24,7 @@ results/**/*.jsonl -diff linguist-generated=true
 *.jpeg binary
 *.pdf binary
 *.zip binary
+
+# Preserve the byte-level records and generated CSV delimiters for the release audit.
+results/direction_v02/**/*.csv -text
+results/direction_v02/**/*.gz binary

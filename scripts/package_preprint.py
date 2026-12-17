@@ -22,7 +22,7 @@ def selected_files() -> list[Path]:
         ROOT / "pyproject.toml",
         ROOT / "CITATION.cff",
         ROOT / "docs" / "research_report.md",
-        ROOT / "paper" / "fe_e_preprint.md",
+        ROOT / "paper" / "fe_e_preprint_v0.1.md",
         ROOT / "paper" / "CODE_ATTACHMENT_README.md",
     ]
     trees = [ROOT / "src", ROOT / "tests", ROOT / "scripts", ROOT / "results"]

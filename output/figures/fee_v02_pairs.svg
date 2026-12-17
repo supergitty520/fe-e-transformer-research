@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="493.27559055118115" height="114" preserveAspectRatio="xMinYMin meet" viewBox="0 0 493 114" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="493.27559055118115" height="114"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-114)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 120,20 L 120,91 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="113.49609375" y="7" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,14) scale(1,-1)">-25</text>
+			<path d="M 160,20 L 160,91 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="153.49609375" y="7" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,14) scale(1,-1)">-20</text>
+			<path d="M 200,20 L 200,91 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="193.49609375" y="7" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,14) scale(1,-1)">-15</text>
+			<path d="M 240,20 L 240,91 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="233.49609375" y="7" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,14) scale(1,-1)">-10</text>
+			<path d="M 280,20 L 280,91 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="275.998779296875" y="7" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,14) scale(1,-1)">-5</text>
+			<path d="M 320,20 L 320,91 Z" style="stroke: rgb(27%,36%,43%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="317.497314453125" y="7" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,14) scale(1,-1)">0</text>
+			<path d="M 360,20 L 360,91 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="354.869384765625" y="7" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,14) scale(1,-1)">+5</text>
+			<path d="M 400,20 L 400,91 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="392.36669921875" y="7" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,14) scale(1,-1)">+10</text>
+			<path d="M 440,20 L 440,91 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="432.36669921875" y="7" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,14) scale(1,-1)">+15</text>
+			<path d="M 480,20 L 480,91 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="472.36669921875" y="7" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,14) scale(1,-1)">+20</text>
+			<text x="2" y="100" style="font-weight: bold; font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,200) scale(1,-1)">Protocol</text>
+			<text x="254.4775390625" y="100" style="font-weight: bold; font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,200) scale(1,-1)">Difference in success rate (pp)</text>
+			<text x="2" y="78" style="font-weight: bold; font-family: Arial, sans-serif; font-size: 9px;fill: rgb(8%,17%,25%); stroke:none;" transform="translate(0,156) scale(1,-1)">A    Stress</text>
+			<path d="M 278.333333,81 L 420,81 Z" style="stroke: rgb(0%,43%,43%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 278.333333,77 L 278.333333,85 Z" style="stroke: rgb(0%,43%,43%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 420,77 L 420,85 Z" style="stroke: rgb(0%,43%,43%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<circle cx="345.0" cy="81" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<text x="2" y="53" style="font-weight: bold; font-family: Arial, sans-serif; font-size: 9px;fill: rgb(8%,17%,25%); stroke:none;" transform="translate(0,106) scale(1,-1)">A    Clean</text>
+			<path d="M 261.666667,56 L 395,56 Z" style="stroke: rgb(0%,43%,43%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 261.666667,52 L 261.666667,60 Z" style="stroke: rgb(0%,43%,43%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 395,52 L 395,60 Z" style="stroke: rgb(0%,43%,43%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<circle cx="328.3333333333333" cy="56" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<text x="2" y="28" style="font-weight: bold; font-family: Arial, sans-serif; font-size: 9px;fill: rgb(8%,17%,25%); stroke:none;" transform="translate(0,56) scale(1,-1)">B    Stress</text>
+			<path d="M 132.5,31 L 332.5,31 Z" style="stroke: rgb(67%,31%,13%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 132.5,27 L 132.5,35 Z" style="stroke: rgb(67%,31%,13%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 332.5,27 L 332.5,35 Z" style="stroke: rgb(67%,31%,13%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<circle cx="232.5" cy="31" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(67%,31%,13%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>

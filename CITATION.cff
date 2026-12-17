@@ -1,15 +1,25 @@
 cff-version: 1.2.0
-message: "If you use FE-E or this experimental package, please cite this preprint."
+message: "Please cite the v0.2 preprint when using these experiments."
 title: "FE-E: Finite-Element and Entropy Control of Adjoint Propagation in Deep Transformers"
 type: software
 authors:
   - family-names: WANG
     given-names: XUEZHENG
-version: 0.1
-date-released: 2026-08-07
+version: "0.2"
+date-released: 2026-12-17
 repository-code: "https://github.com/supergitty520/fe-e-transformer-research"
-url: "https://github.com/supergitty520/fe-e-transformer-research"
+url: "https://github.com/supergitty520/fe-e-transformer-research/releases/tag/v0.2"
 abstract: >-
-  FE-E treats task-loss gradients with respect to Transformer residual states
-  as a finite-element adjoint field over depth and controls its stiffness,
-  mass energy, and mesh-relative entropy.
+  A paired study of finite-element adjoint mass corrections in a 128-layer
+  Transformer, with gradient-matched and displacement-matched random controls.
+preferred-citation:
+  type: report
+  title: "FE-E: Finite-Element and Entropy Control of Adjoint Propagation in Deep Transformers"
+  authors:
+    - family-names: WANG
+      given-names: XUEZHENG
+  version: "0.2"
+  year: 2026
+  month: 12
+  date-released: 2026-12-17
+  url: "https://github.com/supergitty520/fe-e-transformer-research/releases/tag/v0.2"

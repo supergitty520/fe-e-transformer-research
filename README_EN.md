@@ -2,22 +2,23 @@
 
 **English** | [中文](README.md)
 
-FE-E is an engineering research prototype that applies one-dimensional linear finite-element stiffness
-and mass operators to task gradients along a Transformer residual stream. A relative entropy coverage
-term describes how gradient energy is distributed across depth.
+**Public preprint v0.2 · 17 December 2026 · XUEZHENG WANG**
 
-The method is named **FE-E (Finite-Element and Entropy)**. This repository is a research record, not a
-mature training recipe. The current evidence does not support FE-E as a universal optimizer or default
-regularizer. In the latest 128-layer, single-seed dose-by-propagation-noise experiment, FE-E reached the
-confirmed 99% token-accuracy endpoint earlier in 3 of 12 paired conditions and later in 9. Positive
-results were limited to persistent middle-layer energy concentration and a low-dose, high-frequency
-perturbation condition. A more defensible direction is to use stiffness, mass, and entropy first as
-propagation observers, then test whether they predict future instability well enough to trigger rare,
-reversible interventions.
+[PDF](output/pdf/FE-E_preprint_v0.2.pdf) · [Manuscript](paper/fe_e_preprint.md) · [Evidence and replication](results/direction_v02/README.md) · [Release](https://github.com/supergitty520/fe-e-transformer-research/releases/tag/v0.2) · [Original v0.1](paper/fe_e_preprint_v0.1.md)
 
-> **Private research preview · 2026-08-07**  
-> Positive findings, negative findings, invalid runs, active stops, and method changes are retained.
-> No single-seed result may be extrapolated into a claimed benefit for 7B-scale language-model training.
+FE-E measures the task gradient at each residual state as a field over depth. The revision tests the direction of its mass correction. **On synthetic reversal, we found no reliable evidence that the mass direction improves success over a matched Gaussian direction.** The results also leave equivalence unresolved.
+
+| Matching and condition | Mass | Gaussian | Difference in success, pp [pointwise 95% interval] |
+|---|---:|---:|---:|
+| Added gradient, stress, primary | 80/96 | 77/96 | +3.13 [−5.21, +12.50] |
+| Added gradient, clean | 83/96 | 82/96 | +1.04 [−7.29, +9.38] |
+| Extra displacement, stress, follow-up | 48/64 | 55/64 | −10.94 [−23.44, +1.56] |
+
+The study follows 1,536 complete training paths across 160 seeds. Rows one and two reuse the same seeds. Row three uses new seeds and task-only moment updates in the four direction arms. Success requires three consecutive evaluations at or above 99% token accuracy by update 4,096.
+
+At the first event, the Gaussian correction produced a median 69.6 times the extra parameter displacement of mass despite matching the added gradient norm. In 24 independent CPU probes mass changed predictions more in every seed, yet improved immediate loss over GS in only ten.
+
+Run <code>python3 -B scripts/check_direction_release.py</code> from the repository root to check key results without a GPU. The [replication guide](results/direction_v02/README.md) also covers full reanalysis and training. This preprint has not undergone peer review. The August materials below remain as a historical record. The revision corrects the timing comparison and qualifies the theoretical claims.
 
 ## Repository guide
 
@@ -40,7 +41,7 @@ reversible interventions.
 
 The full mathematical audit is in the [Chinese technical report](docs/research_report.md). The early
 five-seed comparison is summarized in [direct comparison results](results/direct_compare_summary.md),
-and the latest conditional experiment is documented in the
+and the August conditional experiment is documented in the
 [dose-by-propagation-noise report](docs/mlx_d128_s47_fee_dose_noise_acc99_report.md). The English
 experiment registry links every detailed report without duplicating raw evidence.
 
@@ -62,8 +63,8 @@ automatic differentiation. Detached gradients are valid diagnostics but cannot t
   concentration in the intended directions.
 - Better propagation diagnostics do **not** reliably imply faster task learning.
 - FE-E has not shown a general advantage over Gradient Smoothing or AdamW from 24 to 192 layers.
-- A single FE-E intervention step costs about `2.24×` an ordinary step in the latest MLX experiment.
-- In the latest 12 paired conditions, 3 reached the endpoint earlier and 9 later with FE-E.
+- A single FE-E intervention step costs about `2.24×` an ordinary step in the August MLX experiment.
+- In the 12 August paired conditions, 3 reached the endpoint earlier and 9 later with FE-E.
 - The middle-layer energy-concentration condition produced a narrow positive signal at 3% and 5% dose,
   but only for one seed.
 - A 192-layer isomorphic learning-rate-shock comparison had GSF confirm 99% accuracy 250 steps later
@@ -137,8 +138,7 @@ should use `FEERegularizer` and `fe_e`.
 
 ## Authorship and release status
 
-The signed English preprint lists **XUEZHENG WANG** as author. An anonymous Markdown version is retained
+The signed English preprint lists **XUEZHENG WANG** as author. An anonymous v0.1 Markdown version is retained
 separately for blind review. Software, tests, experiment, and analysis code are Apache-2.0; papers,
 research documentation, figures, and program-generated experiment data are CC BY 4.0. See
-[License Scope](LICENSE_SCOPE.md). GitHub Private visibility controls access but does not revoke rights
-already granted to lawful recipients by these licenses.
+[License Scope](LICENSE_SCOPE.md).

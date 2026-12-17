@@ -1,0 +1,32 @@
+{
+  "0.001": {
+    "count": 122,
+    "seeds": [
+      1435,
+      1438,
+      1457
+    ],
+    "before_either": 0,
+    "before_M": 0,
+    "before_noise": 75,
+    "remaining": 61,
+    "hits": {
+      "post_M": 45,
+      "post_noise": 53
+    }
+  },
+  "0.01": {
+    "count": 3,
+    "seeds": [
+      1435
+    ],
+    "before_either": 0,
+    "before_M": 0,
+    "before_noise": 3,
+    "remaining": 63,
+    "hits": {
+      "post_M": 47,
+      "post_noise": 55
+    }
+  }
+}

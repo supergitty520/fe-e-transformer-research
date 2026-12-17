@@ -40,7 +40,7 @@ from reportlab.platypus import (
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PAPER = ROOT / "paper" / "fe_e_preprint.md"
+PAPER = ROOT / "paper" / "fe_e_preprint_v0.1.md"
 RESULTS = ROOT / "results"
 
 NAVY = HexColor("#102A43")

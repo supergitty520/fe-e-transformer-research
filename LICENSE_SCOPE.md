@@ -8,6 +8,12 @@ Copyright © 2026 XUEZHENG WANG
 This repository uses layered licensing. Path rules take precedence over general descriptions. An
 explicit license notice attached to a file takes precedence for that file.
 
+## v0.2 · 2026-12-17
+
+新增目录 <code>results/direction_v02/</code> 中的 Python 代码与测试沿用 Apache-2.0。该目录的研究方案、记录和数据沿用 CC BY 4.0。
+
+Within <code>results/direction_v02/</code>, Python software and tests follow Apache-2.0. The plans, documents and measurements follow CC BY 4.0.
+
 ## Apache License 2.0 — software
 
 以下内容按根目录 [LICENSE](LICENSE) 中的 Apache License 2.0 授权：
@@ -50,7 +56,7 @@ The following material is licensed under
 Recommended attribution / 建议署名：
 
 > XUEZHENG WANG, “FE-E: Finite-Element and Entropy Control of Adjoint Propagation in Deep
-> Transformers,” version 0.1, 2026,
+> Transformers,” version 0.2, 2026,
 > <https://github.com/supergitty520/fe-e-transformer-research>. See `CITATION.cff`.
 
 When sharing adapted material, identify changes and retain a link or reference to the source and the

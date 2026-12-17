@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="493.27559055118115" height="164" preserveAspectRatio="xMinYMin meet" viewBox="0 0 493 164" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="493.27559055118115" height="164"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-164)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="4" y="151" style="font-weight: bold; font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,302) scale(1,-1)">Predictive KL ratio    /    mass divided by Gaussian</text>
+			<path d="M 43,32 L 478.275591,32 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="26.9892578125" y="29.0" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,58) scale(1,-1)">10</text>
+			<path d="M 43,63.808254 L 478.275591,63.808254 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="21.98388671875" y="60.80825382923548" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,121) scale(1,-1)">100</text>
+			<path d="M 43,95.616508 L 478.275591,95.616508 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="14.478027343749996" y="92.61650765847097" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,185) scale(1,-1)">1,000</text>
+			<path d="M 43,127.424761 L 478.275591,127.424761 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="9.472656249999996" y="124.42476148770642" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,248) scale(1,-1)">10,000</text>
+			<path d="M 43,32 L 43,137 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="37.99462890625" y="19" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,38) scale(1,-1)">30</text>
+			<path d="M 120.804172,32 L 120.804172,137 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="115.79880079136078" y="19" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,38) scale(1,-1)">40</text>
+			<path d="M 181.153776,32 L 181.153776,137 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="176.1484050386495" y="19" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,38) scale(1,-1)">50</text>
+			<path d="M 230.462993,32 L 230.462993,137 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="225.45762205819622" y="19" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,38) scale(1,-1)">60</text>
+			<path d="M 308.267165,32 L 308.267165,137 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="303.261793943307" y="19" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,38) scale(1,-1)">80</text>
+			<path d="M 368.616769,32 L 368.616769,137 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="361.10871264372076" y="19" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,38) scale(1,-1)">100</text>
+			<path d="M 428.966374,32 L 428.966374,137 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="421.4583168910095" y="19" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,38) scale(1,-1)">125</text>
+			<path d="M 478.275591,32 L 478.275591,137 Z" style="stroke: rgb(80%,86%,88%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="470.76753391055615" y="19" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,38) scale(1,-1)">150</text>
+			<circle cx="396.0219987270681" cy="125.28308130832286" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="453.93340522637345" cy="123.94797878936151" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="302.44100538832475" cy="98.77736892153844" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="104.59261322955709" cy="81.33992167046135" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="96.96432609058097" cy="109.83617128889304" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="373.00102821735226" cy="121.76082027665898" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="121.94328003915818" cy="84.65038412337296" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="196.4970118096866" cy="87.098659860462" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="344.286608493866" cy="39.646768680765824" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="289.7832986093988" cy="101.74020139478797" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="241.30977940466946" cy="130.12318031405056" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="266.35726227399226" cy="125.67618403751729" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="100.30389351805982" cy="66.90839164960241" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="297.9840026182422" cy="110.83437384615736" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="456.72140584958544" cy="123.28789690209217" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="299.25763805323663" cy="96.73877472374384" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="188.05363618009693" cy="93.81478285061132" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="389.83964217379884" cy="130.97816121775497" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="233.87577519554722" cy="106.88979634838672" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="338.4774759881817" cy="119.94626963583114" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="409.71149775758334" cy="127.00484594100864" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="123.63685075000983" cy="97.62060680430174" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="299.7524696205334" cy="119.66975117360032" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<circle cx="256.9710992447034" cy="85.44862920660404" r="3.2" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<text x="126.59458238496556" y="3" style="font-weight: bold; font-family: Arial, sans-serif; font-size: 9px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,6) scale(1,-1)">Extra displacement ratio    /    Gaussian divided by mass</text>
+		</g>
+	</g>
+</svg>
